@@ -35,14 +35,15 @@ def run_game():
         #         sys.exit()
 
         ship.update()
-        bullets.update()
+        # bullets.update()
 
         # Get rid of bullets that have disappeared.
-        for bullet in bullets.copy():
-            if bullet.rect.bottom <= 0:
-                bullets.remove(bullet)
+        # for bullet in bullets.copy():
+        #     if bullet.rect.bottom <= 0:
+        #         bullets.remove(bullet)
         # print(len(bullets))
 
+        gf.update_bullets(aliens, bullets)
         gf.update_aliens(ai_settings, aliens)
 
         # Redraw the screen during each pass through the loop.
