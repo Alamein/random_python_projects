@@ -43,7 +43,7 @@ def run_game():
         #         bullets.remove(bullet)
         # print(len(bullets))
 
-        gf.update_bullets(aliens, bullets)
+        gf.update_bullets(ai_settings, screen, ship, aliens, bullets)
         gf.update_aliens(ai_settings, aliens)
 
         # Redraw the screen during each pass through the loop.
